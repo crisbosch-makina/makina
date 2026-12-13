@@ -14,8 +14,10 @@ Makina is a shadcn-based design system with AI interaction patterns. Read this f
 5. New components follow the shadcn pattern: a plain function component, `data-slot` attribute, `cva` for variants, forwarded props.
 6. Add new shadcn components with `pnpm dlx shadcn@latest add <name>` run inside `packages/ui`.
 
-## AI interaction patterns (planned)
-Streaming response, tool-call state, approval request, confidence indicator, agent status. Each gets a component, a usage doc in `docs/`, and a prototype example.
+## AI interaction patterns
+Built: `streaming-response`, `approval-request` (usage docs in `docs/`, demo in `apps/prototypes`).
+Planned: tool-call state, confidence indicator, agent status.
+Each pattern gets a component, a usage doc in `docs/`, and a prototype example. Components are presentational and controlled by the parent. Always show the exact action an agent will take before asking for approval.
 
 ## Before finishing
 Run `pnpm typecheck` and `pnpm build`. Both must pass.
