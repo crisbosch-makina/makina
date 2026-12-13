@@ -1,0 +1,3 @@
+@import "@makina/ui/styles.css";
+/* Tell Tailwind to scan the UI package for class names */
+@source "../../../packages/ui/src";
